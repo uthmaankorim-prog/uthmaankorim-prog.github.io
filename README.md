@@ -1,1 +1,0 @@
-# cursed.website.analog.game
